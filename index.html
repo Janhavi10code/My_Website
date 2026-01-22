@@ -1,1 +1,112 @@
-sffgfgf
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <META name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>First Webpage</title>
+            <style>
+                body{
+                    margin:0;
+                    padding:0;
+                }
+                header{
+                    background-color: skyblue;
+                    display:flex;
+                    color:white;
+                    padding:10px 20px;
+                    justify-content:space-between;
+                    align-items:center;
+                }
+                .logo{
+                    font-size:1.5em;
+                    font-weight:bold;
+                }
+                .logo span{
+                    color:red;
+                }
+                nav a{
+                    color:white;
+                    padding:10px 15px;
+                    display:inline-block;
+                }
+                nav a:hover{
+                    background: color #555;
+                    border-radius: 4px;
+                }
+                .sidebar{
+                    width: 20%;
+                    height: 500px;
+                    background-color: skyblue;
+                    float:left;
+                    margin:5px;
+                    
+                    
+                }
+                .sidebar .tab{
+                    display:flex;
+                    gap:10px;
+                    margin:10px;
+                    background-color: red;
+                    font-size: 20px;
+                    border: radius 5px;
+                    font-weight:bold;
+                    color:white;
+                    cursor: pointer;
+                    text-align:center;
+                }
+                .tab:hover{
+                    animation:shake;
+
+                }
+                .mainpage{
+                    width:78%;
+                    height: 500px;
+                    background-color: skyblue;
+                    float:left;
+                    margin:5px;
+                }
+                
+                footer{
+                    clear:both;
+                    background-color: skyblue;
+                    color: white;
+                    text-align:center;
+                    padding: 10px 0;
+                    position: relative;
+                    bottom:0;
+                    width:100%;
+                }
+
+            </style>
+    </head>
+    <body>
+        <header>
+            <div class="logo">My
+                <span>Website</span>
+            </div>
+            <nav>
+                <a href="#home">Home</a>
+                 <a href="#about">About</a>
+                  <a href="#contact">Contact</a>
+            </nav>
+        </header>
+        <main>
+            <div class="sidebar">
+               <nav class="tab">Home</nav>
+               <nav class="tab">Services</nav>
+               <nav class="tab">Clients</nav>
+               <nav></nav>
+            </div>
+            <div class="mainpage"></div>
+            
+        </main>
+    
+    <footer>
+        copyright @ 2026
+    MyWebsite.com
+    </footer>
+    <script>
+        alert("Welcome to my website!");
+    </script>
+    </body>
+</html>
