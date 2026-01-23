@@ -50,6 +50,7 @@
                     font-size: 20px;
                     border: radius 5px;
                     font-weight:bold;
+                    width: 100px;
                     color:white;
                     cursor: pointer;
                     text-align:center;
@@ -90,14 +91,45 @@
                   <a href="#contact">Contact</a>
             </nav>
         </header>
+        
         <main>
             <div class="sidebar">
                <nav class="tab">Home</nav>
                <nav class="tab">Services</nav>
                <nav class="tab">Clients</nav>
-               <nav></nav>
+               <marquee class="prime" direction="left">
+                1. 26th Republic day<br>
+                2. 15th August Independence Day
+               </marquee>
             </div>
-            <div class="mainpage"></div>
+
+
+            <div class="mainpage">
+                <form>
+                    <div class="mb-3">
+                        <label class="form">First Name</label>
+                        <input type="text" class="form-control">
+                         <label class="form">Last Name</label>
+                         <input type="text" class="form-control">
+                    
+                    </div><br>
+                    <div class="mb-3">
+                            <label class="form-label">Email address</label><br>
+                            <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+                            <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div><br>
+                    </div>
+                        <div class="mb-3">
+                            <label for="exampleInputPassword1" class="form-label">Password</label><br>
+                            <input type="password" class="form-control" id="exampleInputPassword1">
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                            <label class="form-check-label" for="exampleCheck1">Check me out</label><br><br>
+                        </div>
+                            <button type="submit" class="btn btn-primary">Submit</button>
+                            <button type="submit" class="btn btn-primary">Login</button>
+                </form>
+             </div>
             
         </main>
     
@@ -106,7 +138,7 @@
     MyWebsite.com
     </footer>
     <script>
-        alert("Welcome to my website!");
+        //alert("Welcome to my website!");
     </script>
     </body>
 </html>
