@@ -1,144 +1,178 @@
 <!DOCTYPE html>
 <html>
-    <head>
-        <meta charset="UTF-8">
-        <META name="viewport" content="width=device-width, initial-scale=1.0">
-            <title>First Webpage</title>
-            <style>
-                body{
-                    margin:0;
-                    padding:0;
-                }
-                header{
-                    background-color: skyblue;
-                    display:flex;
-                    color:white;
-                    padding:10px 20px;
-                    justify-content:space-between;
-                    align-items:center;
-                }
-                .logo{
-                    font-size:1.5em;
-                    font-weight:bold;
-                }
-                .logo span{
-                    color:red;
-                }
-                nav a{
-                    color:white;
-                    padding:10px 15px;
-                    display:inline-block;
-                }
-                nav a:hover{
-                    background: color #555;
-                    border-radius: 4px;
-                }
-                .sidebar{
-                    width: 20%;
-                    height: 500px;
-                    background-color: skyblue;
-                    float:left;
-                    margin:5px;
-                    
-                    
-                }
-                .sidebar .tab{
-                    display:flex;
-                    gap:10px;
-                    margin:10px;
-                    background-color: red;
-                    font-size: 20px;
-                    border: radius 5px;
-                    font-weight:bold;
-                    width: 100px;
-                    color:white;
-                    cursor: pointer;
-                    text-align:center;
-                }
-                .tab:hover{
-                    animation:shake;
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML, CSS & JavaScript Quiz</title>
 
-                }
-                .mainpage{
-                    width:78%;
-                    height: 500px;
-                    background-color: skyblue;
-                    float:left;
-                    margin:5px;
-                }
-                
-                footer{
-                    clear:both;
-                    background-color: skyblue;
-                    color: white;
-                    text-align:center;
-                    padding: 10px 0;
-                    position: relative;
-                    bottom:0;
-                    width:100%;
-                }
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            padding: 20px;
+        }
+        .quiz-container {
+            background: #fff;
+            padding: 20px;
+            max-width: 600px;
+            margin: auto;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+        }
+        .question {
+            font-weight: bold;
+            margin: 15px 0 5px;
+        }
+        .options label {
+            display: block;
+            margin: 5px 0;
+            cursor: pointer;
+        }
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            margin-top: 15px;
+            background: #28a745;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .btn:hover {
+            background: #218838;
+        }
+        .timer {
+            text-align: right;
+            font-weight: bold;
+            color: #d9534f;
+        }
+    </style>
+</head>
 
-            </style>
-    </head>
-    <body>
-        <header>
-            <div class="logo">My
-                <span>Website</span>
-            </div>
-            <nav>
-                <a href="#home">Home</a>
-                 <a href="#about">About</a>
-                  <a href="#contact">Contact</a>
-            </nav>
-        </header>
-        
-        <main>
-            <div class="sidebar">
-               <nav class="tab">Home</nav>
-               <nav class="tab">Services</nav>
-               <nav class="tab">Clients</nav>
-               <marquee class="prime" direction="left">
-                1. 26th Republic day<br>
-                2. 15th August Independence Day
-               </marquee>
-            </div>
+<body>
+<div class="quiz-container">
+    <h1>Quiz Game</h1>
+    <div class="timer">
+        Time Left: <span id="time">60</span>s
+    </div>
+    <div id="quiz"></div>
+    <button class="btn" id="submit">Submit Quiz</button>
+    <div id="result"></div>
+</div>
 
-
-            <div class="mainpage">
-                <form>
-                    <div class="mb-3">
-                        <label class="form">First Name</label>
-                        <input type="text" class="form-control">
-                         <label class="form">Last Name</label>
-                         <input type="text" class="form-control">
-                    
-                    </div><br>
-                    <div class="mb-3">
-                            <label class="form-label">Email address</label><br>
-                            <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
-                            <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div><br>
-                    </div>
-                        <div class="mb-3">
-                            <label for="exampleInputPassword1" class="form-label">Password</label><br>
-                            <input type="password" class="form-control" id="exampleInputPassword1">
-                        </div>
-                        <div class="mb-3 form-check">
-                            <input type="checkbox" class="form-check-input" id="exampleCheck1">
-                            <label class="form-check-label" for="exampleCheck1">Check me out</label><br><br>
-                        </div>
-                            <button type="submit" class="btn btn-primary">Submit</button>
-                            <button type="submit" class="btn btn-primary">Login</button>
-                </form>
-             </div>
+<script>
+const quizData = [
+    {
+        Question: "What does HTML stand for?",
+        options: [
+            "Hyper Text Markup Language",
+            "Hyper Text Machine Language",
+            "HyperLinks Markup Language",
+            "Home Tool Markup Language"
+        ],
+        answer: 0
+    },
+    {
+        Question: "Which HTML tag is used to create a hyperlink?",
+        options: [
+            "<link>",
+            "<a>", 
+            "<href>", 
+            "<url>"
             
-        </main>
-    
-    <footer>
-        copyright @ 2026
-    MyWebsite.com
-    </footer>
-    <script>
-        //alert("Welcome to my website!");
-    </script>
-    </body>
+        ],
+        answer: 1
+    },
+    {
+        Question: "Which tag is used to insert an image in HTML?",
+        options: [
+            "<img>",
+            "<image>", 
+            "<src>", 
+            "<pic>"
+        ],
+        answer: 0
+    },
+    {
+        Question: "Which HTML tag is used for the largest heading?",
+        options: [
+            "<heading>",
+            "<h6>",
+            "<h1>",
+            "<head>"
+        ],
+        answer: 2
+    }
+];
+
+const quizContainer = document.getElementById("quiz");
+const submitBtn = document.getElementById("submit");
+const timeEl = document.getElementById("time");
+
+let timeLeft = 60;
+const timer = setInterval(() => {
+    timeLeft--;
+    timeEl.textContent = timeLeft;
+
+    if (timeLeft <= 0) {
+        clearInterval(timer);
+        submitQuiz();
+    }
+}, 1000);
+
+function loadQuiz() {
+    quizContainer.innerHTML = "";
+
+    quizData.forEach((q, index) => {
+        const questionEl = document.createElement("div");
+        questionEl.className = "question";
+        questionEl.textContent = `${index + 1}. ${q.Question}`;
+
+        const optionsEl = document.createElement("div");
+        optionsEl.className = "options";
+
+        q.options.forEach((option, i) => {
+            const label = document.createElement("label");
+            const radio = document.createElement("input");
+            radio.type = "radio";
+            radio.name = `q${index}`;
+            radio.value = i;
+
+            label.appendChild(radio);
+            label.appendChild(document.createTextNode(" " + option));
+
+            optionsEl.appendChild(label);
+        });
+
+        quizContainer.appendChild(questionEl);
+        quizContainer.appendChild(optionsEl);
+    });
+}
+
+function submitQuiz() {
+    clearInterval(timer);
+    let score = 0;
+
+    quizData.forEach((q, index) => {
+        const selected = document.querySelector(`input[name="q${index}"]:checked`);
+        if (selected && parseInt(selected.value) === q.answer) {
+            score++;
+        }
+    });
+
+    document.getElementById("result").innerHTML =
+        `<h2>Your Score: ${score} / ${quizData.length}</h2>`;
+
+    submitBtn.disabled = true;
+}
+
+submitBtn.addEventListener("click", submitQuiz);
+loadQuiz();
+</script>
+</body>
 </html>
